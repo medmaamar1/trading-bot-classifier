@@ -1,0 +1,42 @@
+# Trading Security System - Main Dependencies
+# Core web framework and utilities
+Flask>=2.3.0
+Werkzeug>=2.3.0
+Jinja2>=3.1.0
+
+# Machine learning and data processing
+joblib>=1.3.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+pandas>=2.0.0
+
+# Date and time handling
+python-dateutil>=2.8.0
+pytz>=2023.3
+
+# HTTP and API utilities
+requests>=2.31.0
+
+# Development and testing (optional)
+pytest>=7.4.0
+pytest-flask>=1.2.0
+black>=23.0.0
+flake8>=6.0.0
+
+# Production deployment (optional)
+gunicorn>=21.2.0
+flask-cors>=4.0.0
+flask-limiter>=3.5.0
+flask-talisman>=1.1.0
+
+# Monitoring and logging (optional)
+prometheus-client>=0.17.0
+structlog>=23.1.0
+
+# Security and validation (optional)
+marshmallow>=3.20.0
+cryptography>=41.0.0
+
+# Performance optimization (optional)
+redis>=4.6.0
+celery>=5.3.0 

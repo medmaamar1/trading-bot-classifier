@@ -1,0 +1,27 @@
+{
+  "required_features": [
+    "max_time_diff",
+    "std_time_diff",
+    "num_time_events",
+    "num_behavior_movements",
+    "events_per_sec",
+    "total_duration",
+    "avg_time_diff"
+  ],
+  "feature_importances": {
+    "max_time_diff": 0.20750801808460834,
+    "std_time_diff": 0.21702013691401503,
+    "num_time_events": 0.17572898768445486,
+    "num_behavior_movements": 0.17180961175266457,
+    "events_per_sec": 0.0732264555163532,
+    "total_duration": 0.06700365473849779,
+    "avg_time_diff": 0.08770313530940611
+  },
+  "label_map": {
+    "human": 0,
+    "mod_bot": 1,
+    "adv_bot": 2,
+    "moderate_bot": 1,
+    "advanced_bot": 2
+  }
+}

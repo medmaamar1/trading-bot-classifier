@@ -1,0 +1,1231 @@
+2025-08-11 10:49:57,890 - CRITICAL - Security model not found at C:\Users\OrdiOne\Desktop\bot\bot_detection_model.pkl
+2025-08-11 10:52:58,650 - CRITICAL - Security model not found at C:\Users\OrdiOne\Desktop\bot\bot_detection_model\bot_detection_model.pkl
+2025-08-11 10:54:51,898 - INFO - Model loaded successfully from C:\Users\OrdiOne\Desktop\bot\Ai Model\bot_detection_model\bot_detection_model.pkl
+2025-08-11 10:54:51,898 - INFO - Requires 7 features: max_time_diff, std_time_diff, num_time_events, num_behavior_movements, events_per_sec, total_duration, avg_time_diff
+2025-08-11 10:54:51,898 - INFO - Label mapping: {0: 'human', 1: 'moderate_bot', 2: 'advanced_bot'}
+2025-08-11 10:54:53,333 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.20.10.3:5000
+2025-08-11 10:54:53,333 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-11 10:54:53,366 - INFO -  * Restarting with watchdog (windowsapi)
+2025-08-11 10:54:58,663 - INFO - Model loaded successfully from C:\Users\OrdiOne\Desktop\bot\Ai Model\bot_detection_model\bot_detection_model.pkl
+2025-08-11 10:54:58,663 - INFO - Requires 7 features: max_time_diff, std_time_diff, num_time_events, num_behavior_movements, events_per_sec, total_duration, avg_time_diff
+2025-08-11 10:54:58,663 - INFO - Label mapping: {0: 'human', 1: 'moderate_bot', 2: 'advanced_bot'}
+2025-08-11 10:54:58,743 - WARNING -  * Debugger is active!
+2025-08-11 10:54:58,754 - INFO -  * Debugger PIN: 109-414-890
+2025-08-11 10:55:08,323 - INFO - 127.0.0.1 - - [11/Aug/2025 10:55:08] "GET / HTTP/1.1" 200 -
+2025-08-11 10:56:58,793 - INFO -  * Detected change in 'C:\\Users\\OrdiOne\\Desktop\\bot\\app.py', reloading
+2025-08-11 10:56:58,939 - INFO -  * Detected change in 'C:\\Users\\OrdiOne\\Desktop\\bot\\app.py', reloading
+2025-08-11 10:56:59,718 - INFO -  * Restarting with watchdog (windowsapi)
+2025-08-11 10:57:07,049 - INFO - Model loaded successfully from C:\Users\OrdiOne\Desktop\bot\Ai Model\bot_detection_model\bot_detection_model.pkl
+2025-08-11 10:57:07,049 - INFO - Requires 7 features: max_time_diff, std_time_diff, num_time_events, num_behavior_movements, events_per_sec, total_duration, avg_time_diff
+2025-08-11 10:57:07,058 - INFO - Label mapping: {0: 'human', 1: 'moderate_bot', 2: 'advanced_bot'}
+2025-08-11 10:57:07,132 - WARNING -  * Debugger is active!
+2025-08-11 10:57:07,140 - INFO -  * Debugger PIN: 109-414-890
+2025-08-11 10:57:52,761 - INFO -  * Detected change in 'C:\\Users\\OrdiOne\\Desktop\\bot\\app.py', reloading
+2025-08-11 10:57:52,763 - INFO -  * Detected change in 'C:\\Users\\OrdiOne\\Desktop\\bot\\app.py', reloading
+2025-08-11 10:57:52,765 - INFO -  * Detected change in 'C:\\Users\\OrdiOne\\Desktop\\bot\\app.py', reloading
+2025-08-11 10:57:54,087 - INFO -  * Restarting with watchdog (windowsapi)
+2025-08-11 10:57:58,734 - INFO - Model loaded successfully from C:\Users\OrdiOne\Desktop\bot\Ai Model\bot_detection_model\bot_detection_model.pkl
+2025-08-11 10:57:58,734 - INFO - Requires 7 features: max_time_diff, std_time_diff, num_time_events, num_behavior_movements, events_per_sec, total_duration, avg_time_diff
+2025-08-11 10:57:58,734 - INFO - Label mapping: {0: 'human', 1: 'moderate_bot', 2: 'advanced_bot'}
+2025-08-11 10:57:58,800 - WARNING -  * Debugger is active!
+2025-08-11 10:57:58,809 - INFO -  * Debugger PIN: 109-414-890
+2025-08-11 10:59:31,255 - INFO - Model loaded successfully from C:\Users\OrdiOne\Desktop\bot\Ai Model\bot_detection_model\bot_detection_model.pkl
+2025-08-11 10:59:31,255 - INFO - Requires 7 features: max_time_diff, std_time_diff, num_time_events, num_behavior_movements, events_per_sec, total_duration, avg_time_diff
+2025-08-11 10:59:31,255 - INFO - Label mapping: {0: 'human', 1: 'moderate_bot', 2: 'advanced_bot'}
+2025-08-11 10:59:32,711 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.20.10.3:5000
+2025-08-11 10:59:32,711 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-11 10:59:32,747 - INFO -  * Restarting with watchdog (windowsapi)
+2025-08-11 10:59:38,070 - INFO - Model loaded successfully from C:\Users\OrdiOne\Desktop\bot\Ai Model\bot_detection_model\bot_detection_model.pkl
+2025-08-11 10:59:38,070 - INFO - Requires 7 features: max_time_diff, std_time_diff, num_time_events, num_behavior_movements, events_per_sec, total_duration, avg_time_diff
+2025-08-11 10:59:38,071 - INFO - Label mapping: {0: 'human', 1: 'moderate_bot', 2: 'advanced_bot'}
+2025-08-11 10:59:38,128 - WARNING -  * Debugger is active!
+2025-08-11 10:59:38,136 - INFO -  * Debugger PIN: 109-414-890
+2025-08-11 10:59:42,822 - INFO - 127.0.0.1 - - [11/Aug/2025 10:59:42] "GET / HTTP/1.1" 200 -
+2025-08-11 10:59:49,855 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 10:59:49,856 - INFO - 127.0.0.1 - - [11/Aug/2025 10:59:49] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 10:59:54,870 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 10:59:54,877 - INFO - 127.0.0.1 - - [11/Aug/2025 10:59:54] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 10:59:59,923 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 10:59:59,928 - INFO - 127.0.0.1 - - [11/Aug/2025 10:59:59] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:00:04,907 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:00:04,908 - INFO - 127.0.0.1 - - [11/Aug/2025 11:00:04] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:00:09,918 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:00:09,918 - INFO - 127.0.0.1 - - [11/Aug/2025 11:00:09] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:00:14,917 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:00:14,918 - INFO - 127.0.0.1 - - [11/Aug/2025 11:00:14] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:00:19,910 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:00:19,910 - INFO - 127.0.0.1 - - [11/Aug/2025 11:00:19] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:00:24,908 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:00:24,908 - INFO - 127.0.0.1 - - [11/Aug/2025 11:00:24] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:00:29,917 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:00:29,919 - INFO - 127.0.0.1 - - [11/Aug/2025 11:00:29] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:00:34,922 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:00:34,922 - INFO - 127.0.0.1 - - [11/Aug/2025 11:00:34] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:00:39,912 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:00:39,912 - INFO - 127.0.0.1 - - [11/Aug/2025 11:00:39] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:00:44,920 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:00:44,920 - INFO - 127.0.0.1 - - [11/Aug/2025 11:00:44] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:00:49,916 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:00:49,916 - INFO - 127.0.0.1 - - [11/Aug/2025 11:00:49] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:00:54,911 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:00:54,911 - INFO - 127.0.0.1 - - [11/Aug/2025 11:00:54] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:01:23,919 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:01:23,919 - INFO - 127.0.0.1 - - [11/Aug/2025 11:01:23] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:02:23,922 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:02:23,926 - INFO - 127.0.0.1 - - [11/Aug/2025 11:02:23] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:03:20,342 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:03:20,346 - INFO - 127.0.0.1 - - [11/Aug/2025 11:03:20] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:03:23,197 - INFO - 127.0.0.1 - - [11/Aug/2025 11:03:23] "GET / HTTP/1.1" 200 -
+2025-08-11 11:03:23,324 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:03:23,326 - INFO - 127.0.0.1 - - [11/Aug/2025 11:03:23] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:03:24,824 - INFO - 127.0.0.1 - - [11/Aug/2025 11:03:24] "GET / HTTP/1.1" 200 -
+2025-08-11 11:03:24,927 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:03:24,929 - INFO - 127.0.0.1 - - [11/Aug/2025 11:03:24] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:03:43,598 - INFO - Model loaded successfully from C:\Users\OrdiOne\Desktop\bot\Ai Model\bot_detection_model\bot_detection_model.pkl
+2025-08-11 11:03:43,598 - INFO - Requires 7 features: max_time_diff, std_time_diff, num_time_events, num_behavior_movements, events_per_sec, total_duration, avg_time_diff
+2025-08-11 11:03:43,598 - INFO - Label mapping: {0: 'human', 1: 'moderate_bot', 2: 'advanced_bot'}
+2025-08-11 11:03:45,046 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.20.10.3:5000
+2025-08-11 11:03:45,053 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-11 11:03:45,075 - INFO -  * Restarting with watchdog (windowsapi)
+2025-08-11 11:03:50,536 - INFO - Model loaded successfully from C:\Users\OrdiOne\Desktop\bot\Ai Model\bot_detection_model\bot_detection_model.pkl
+2025-08-11 11:03:50,536 - INFO - Requires 7 features: max_time_diff, std_time_diff, num_time_events, num_behavior_movements, events_per_sec, total_duration, avg_time_diff
+2025-08-11 11:03:50,536 - INFO - Label mapping: {0: 'human', 1: 'moderate_bot', 2: 'advanced_bot'}
+2025-08-11 11:03:50,588 - WARNING -  * Debugger is active!
+2025-08-11 11:03:50,595 - INFO -  * Debugger PIN: 109-414-890
+2025-08-11 11:03:56,860 - INFO - 127.0.0.1 - - [11/Aug/2025 11:03:56] "GET / HTTP/1.1" 200 -
+2025-08-11 11:03:57,216 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:03:57,235 - INFO - 127.0.0.1 - - [11/Aug/2025 11:03:57] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:04:02,230 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:04:02,230 - INFO - 127.0.0.1 - - [11/Aug/2025 11:04:02] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:05:12,830 - INFO - Model loaded successfully from C:\Users\OrdiOne\Desktop\bot\Ai Model\bot_detection_model\bot_detection_model.pkl
+2025-08-11 11:05:12,834 - INFO - Requires 7 features: max_time_diff, std_time_diff, num_time_events, num_behavior_movements, events_per_sec, total_duration, avg_time_diff
+2025-08-11 11:05:12,834 - INFO - Label mapping: {0: 'human', 1: 'moderate_bot', 2: 'advanced_bot'}
+2025-08-11 11:05:14,290 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.20.10.3:5000
+2025-08-11 11:05:14,290 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-11 11:05:14,321 - INFO -  * Restarting with watchdog (windowsapi)
+2025-08-11 11:05:20,707 - INFO - Model loaded successfully from C:\Users\OrdiOne\Desktop\bot\Ai Model\bot_detection_model\bot_detection_model.pkl
+2025-08-11 11:05:20,707 - INFO - Requires 7 features: max_time_diff, std_time_diff, num_time_events, num_behavior_movements, events_per_sec, total_duration, avg_time_diff
+2025-08-11 11:05:20,712 - INFO - Label mapping: {0: 'human', 1: 'moderate_bot', 2: 'advanced_bot'}
+2025-08-11 11:05:20,813 - WARNING -  * Debugger is active!
+2025-08-11 11:05:20,820 - INFO -  * Debugger PIN: 109-414-890
+2025-08-11 11:05:29,312 - INFO - 127.0.0.1 - - [11/Aug/2025 11:05:29] "GET / HTTP/1.1" 200 -
+2025-08-11 11:05:29,819 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:05:29,828 - INFO - 127.0.0.1 - - [11/Aug/2025 11:05:29] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:05:34,844 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:05:34,847 - INFO - 127.0.0.1 - - [11/Aug/2025 11:05:34] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:05:39,827 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:05:39,827 - INFO - 127.0.0.1 - - [11/Aug/2025 11:05:39] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:05:44,921 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:05:44,924 - INFO - 127.0.0.1 - - [11/Aug/2025 11:05:44] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:05:49,914 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:05:49,916 - INFO - 127.0.0.1 - - [11/Aug/2025 11:05:49] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:05:54,917 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:05:54,917 - INFO - 127.0.0.1 - - [11/Aug/2025 11:05:54] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:05:59,908 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:05:59,908 - INFO - 127.0.0.1 - - [11/Aug/2025 11:05:59] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:06:04,915 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:06:04,915 - INFO - 127.0.0.1 - - [11/Aug/2025 11:06:04] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:06:09,930 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:06:09,939 - INFO - 127.0.0.1 - - [11/Aug/2025 11:06:09] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:06:14,919 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:06:14,919 - INFO - 127.0.0.1 - - [11/Aug/2025 11:06:14] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:06:19,914 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:06:19,916 - INFO - 127.0.0.1 - - [11/Aug/2025 11:06:19] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:06:24,920 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:06:24,920 - INFO - 127.0.0.1 - - [11/Aug/2025 11:06:24] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:06:29,914 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:06:29,914 - INFO - 127.0.0.1 - - [11/Aug/2025 11:06:29] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:06:34,922 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:06:34,923 - INFO - 127.0.0.1 - - [11/Aug/2025 11:06:34] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:06:39,917 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:06:39,918 - INFO - 127.0.0.1 - - [11/Aug/2025 11:06:39] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:06:43,861 - INFO -  * Detected change in 'C:\\Users\\OrdiOne\\Desktop\\bot\\app.py', reloading
+2025-08-11 11:06:43,866 - INFO -  * Detected change in 'C:\\Users\\OrdiOne\\Desktop\\bot\\app.py', reloading
+2025-08-11 11:06:45,127 - INFO -  * Restarting with watchdog (windowsapi)
+2025-08-11 11:06:52,002 - INFO - Model loaded successfully from C:\Users\OrdiOne\Desktop\bot\Ai Model\bot_detection_model\bot_detection_model.pkl
+2025-08-11 11:06:52,002 - INFO - Requires 7 features: max_time_diff, std_time_diff, num_time_events, num_behavior_movements, events_per_sec, total_duration, avg_time_diff
+2025-08-11 11:06:52,002 - INFO - Label mapping: {0: 'human', 1: 'moderate_bot', 2: 'advanced_bot'}
+2025-08-11 11:06:52,078 - WARNING -  * Debugger is active!
+2025-08-11 11:06:52,086 - INFO -  * Debugger PIN: 109-414-890
+2025-08-11 11:07:13,516 - INFO -  * Detected change in 'C:\\Users\\OrdiOne\\Desktop\\bot\\app.py', reloading
+2025-08-11 11:07:13,523 - INFO -  * Detected change in 'C:\\Users\\OrdiOne\\Desktop\\bot\\app.py', reloading
+2025-08-11 11:07:14,498 - INFO -  * Restarting with watchdog (windowsapi)
+2025-08-11 11:07:18,958 - INFO - Model loaded successfully from C:\Users\OrdiOne\Desktop\bot\Ai Model\bot_detection_model\bot_detection_model.pkl
+2025-08-11 11:07:18,958 - INFO - Requires 7 features: max_time_diff, std_time_diff, num_time_events, num_behavior_movements, events_per_sec, total_duration, avg_time_diff
+2025-08-11 11:07:18,958 - INFO - Label mapping: {0: 'human', 1: 'moderate_bot', 2: 'advanced_bot'}
+2025-08-11 11:07:19,032 - WARNING -  * Debugger is active!
+2025-08-11 11:07:19,041 - INFO -  * Debugger PIN: 109-414-890
+2025-08-11 11:07:23,956 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:07:23,957 - INFO - 127.0.0.1 - - [11/Aug/2025 11:07:23] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:08:23,925 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:08:23,928 - INFO - 127.0.0.1 - - [11/Aug/2025 11:08:23] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:09:14,815 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:09:14,817 - INFO - 127.0.0.1 - - [11/Aug/2025 11:09:14] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:09:19,915 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:09:19,916 - INFO - 127.0.0.1 - - [11/Aug/2025 11:09:19] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:09:30,868 - INFO - Model loaded successfully from C:\Users\OrdiOne\Desktop\bot\Ai Model\bot_detection_model\bot_detection_model.pkl
+2025-08-11 11:09:30,868 - INFO - Requires 7 features: max_time_diff, std_time_diff, num_time_events, num_behavior_movements, events_per_sec, total_duration, avg_time_diff
+2025-08-11 11:09:30,869 - INFO - Label mapping: {0: 'human', 1: 'moderate_bot', 2: 'advanced_bot'}
+2025-08-11 11:09:32,388 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.20.10.3:5000
+2025-08-11 11:09:32,388 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-11 11:09:32,407 - INFO -  * Restarting with watchdog (windowsapi)
+2025-08-11 11:09:35,612 - INFO - Model loaded successfully from C:\Users\OrdiOne\Desktop\bot\Ai Model\bot_detection_model\bot_detection_model.pkl
+2025-08-11 11:09:35,612 - INFO - Requires 7 features: max_time_diff, std_time_diff, num_time_events, num_behavior_movements, events_per_sec, total_duration, avg_time_diff
+2025-08-11 11:09:35,613 - INFO - Label mapping: {0: 'human', 1: 'moderate_bot', 2: 'advanced_bot'}
+2025-08-11 11:09:35,649 - WARNING -  * Debugger is active!
+2025-08-11 11:09:35,654 - INFO -  * Debugger PIN: 109-414-890
+2025-08-11 11:09:35,778 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:09:35,779 - INFO - 127.0.0.1 - - [11/Aug/2025 11:09:35] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:09:39,833 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:09:39,834 - INFO - 127.0.0.1 - - [11/Aug/2025 11:09:39] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:09:54,741 - INFO - 127.0.0.1 - - [11/Aug/2025 11:09:54] "GET / HTTP/1.1" 200 -
+2025-08-11 11:09:55,142 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:09:55,166 - INFO - 127.0.0.1 - - [11/Aug/2025 11:09:55] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:10:00,139 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:10:00,140 - INFO - 127.0.0.1 - - [11/Aug/2025 11:10:00] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:10:05,166 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:10:05,178 - INFO - 127.0.0.1 - - [11/Aug/2025 11:10:05] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:10:10,178 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:10:10,185 - INFO - 127.0.0.1 - - [11/Aug/2025 11:10:10] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:10:15,185 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:10:15,195 - INFO - 127.0.0.1 - - [11/Aug/2025 11:10:15] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:10:20,963 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:10:20,964 - INFO - 127.0.0.1 - - [11/Aug/2025 11:10:20] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:10:25,910 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:10:25,911 - INFO - 127.0.0.1 - - [11/Aug/2025 11:10:25] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:10:30,907 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:10:30,908 - INFO - 127.0.0.1 - - [11/Aug/2025 11:10:30] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:10:35,905 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:10:35,905 - INFO - 127.0.0.1 - - [11/Aug/2025 11:10:35] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:10:40,915 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:10:40,915 - INFO - 127.0.0.1 - - [11/Aug/2025 11:10:40] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:10:45,915 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:10:45,916 - INFO - 127.0.0.1 - - [11/Aug/2025 11:10:45] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:10:50,915 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:10:50,915 - INFO - 127.0.0.1 - - [11/Aug/2025 11:10:50] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:10:55,916 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:10:55,916 - INFO - 127.0.0.1 - - [11/Aug/2025 11:10:55] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:11:00,521 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:11:00,522 - INFO - 127.0.0.1 - - [11/Aug/2025 11:11:00] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:11:05,912 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:11:05,913 - INFO - 127.0.0.1 - - [11/Aug/2025 11:11:05] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:11:10,911 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:11:10,912 - INFO - 127.0.0.1 - - [11/Aug/2025 11:11:10] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:11:15,911 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:11:15,912 - INFO - 127.0.0.1 - - [11/Aug/2025 11:11:15] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:11:20,914 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:11:20,915 - INFO - 127.0.0.1 - - [11/Aug/2025 11:11:20] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:11:25,904 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:11:25,904 - INFO - 127.0.0.1 - - [11/Aug/2025 11:11:25] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:11:30,910 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:11:30,911 - INFO - 127.0.0.1 - - [11/Aug/2025 11:11:30] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:11:35,916 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:11:35,918 - INFO - 127.0.0.1 - - [11/Aug/2025 11:11:35] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:11:40,905 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:11:40,906 - INFO - 127.0.0.1 - - [11/Aug/2025 11:11:40] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:11:45,903 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:11:45,904 - INFO - 127.0.0.1 - - [11/Aug/2025 11:11:45] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:11:50,912 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:11:50,913 - INFO - 127.0.0.1 - - [11/Aug/2025 11:11:50] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:11:55,907 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:11:55,908 - INFO - 127.0.0.1 - - [11/Aug/2025 11:11:55] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:12:00,916 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:12:00,916 - INFO - 127.0.0.1 - - [11/Aug/2025 11:12:00] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:12:23,997 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:12:24,000 - INFO - 127.0.0.1 - - [11/Aug/2025 11:12:24] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:13:23,908 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:13:23,910 - INFO - 127.0.0.1 - - [11/Aug/2025 11:13:23] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:14:02,016 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:14:02,018 - INFO - 127.0.0.1 - - [11/Aug/2025 11:14:02] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:14:05,145 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:14:05,146 - INFO - 127.0.0.1 - - [11/Aug/2025 11:14:05] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:14:10,914 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:14:10,914 - INFO - 127.0.0.1 - - [11/Aug/2025 11:14:10] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:14:21,544 - INFO - Model loaded successfully from C:\Users\OrdiOne\Desktop\bot\Ai Model\bot_detection_model\bot_detection_model.pkl
+2025-08-11 11:14:21,544 - INFO - Requires 7 features: max_time_diff, std_time_diff, num_time_events, num_behavior_movements, events_per_sec, total_duration, avg_time_diff
+2025-08-11 11:14:21,544 - INFO - Label mapping: {0: 'human', 1: 'moderate_bot', 2: 'advanced_bot'}
+2025-08-11 11:14:22,931 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.20.10.3:5000
+2025-08-11 11:14:22,932 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-11 11:14:22,947 - INFO -  * Restarting with watchdog (windowsapi)
+2025-08-11 11:14:26,283 - INFO - Model loaded successfully from C:\Users\OrdiOne\Desktop\bot\Ai Model\bot_detection_model\bot_detection_model.pkl
+2025-08-11 11:14:26,283 - INFO - Requires 7 features: max_time_diff, std_time_diff, num_time_events, num_behavior_movements, events_per_sec, total_duration, avg_time_diff
+2025-08-11 11:14:26,283 - INFO - Label mapping: {0: 'human', 1: 'moderate_bot', 2: 'advanced_bot'}
+2025-08-11 11:14:26,314 - WARNING -  * Debugger is active!
+2025-08-11 11:14:26,323 - INFO -  * Debugger PIN: 109-414-890
+2025-08-11 11:14:26,436 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:14:26,437 - INFO - 127.0.0.1 - - [11/Aug/2025 11:14:26] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:14:26,441 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:14:26,442 - INFO - 127.0.0.1 - - [11/Aug/2025 11:14:26] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:14:30,911 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:14:30,911 - INFO - 127.0.0.1 - - [11/Aug/2025 11:14:30] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:14:36,520 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:14:36,544 - INFO - 127.0.0.1 - - [11/Aug/2025 11:14:36] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:14:37,550 - INFO - 127.0.0.1 - - [11/Aug/2025 11:14:37] "GET / HTTP/1.1" 200 -
+2025-08-11 11:14:38,110 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:14:38,231 - INFO - 127.0.0.1 - - [11/Aug/2025 11:14:38] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:14:43,091 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:14:43,092 - INFO - 127.0.0.1 - - [11/Aug/2025 11:14:43] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:14:48,090 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:14:48,091 - INFO - 127.0.0.1 - - [11/Aug/2025 11:14:48] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:14:53,915 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:14:53,915 - INFO - 127.0.0.1 - - [11/Aug/2025 11:14:53] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:14:58,907 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:14:58,908 - INFO - 127.0.0.1 - - [11/Aug/2025 11:14:58] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:15:03,905 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:15:03,905 - INFO - 127.0.0.1 - - [11/Aug/2025 11:15:03] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:15:08,911 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:15:08,911 - INFO - 127.0.0.1 - - [11/Aug/2025 11:15:08] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:15:13,911 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:15:13,912 - INFO - 127.0.0.1 - - [11/Aug/2025 11:15:13] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:15:18,922 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:15:18,924 - INFO - 127.0.0.1 - - [11/Aug/2025 11:15:18] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:15:23,093 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:15:23,094 - INFO - 127.0.0.1 - - [11/Aug/2025 11:15:23] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:15:28,912 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:15:28,913 - INFO - 127.0.0.1 - - [11/Aug/2025 11:15:28] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:15:33,907 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:15:33,907 - INFO - 127.0.0.1 - - [11/Aug/2025 11:15:33] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:15:38,902 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:15:38,903 - INFO - 127.0.0.1 - - [11/Aug/2025 11:15:38] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:15:43,911 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:15:43,911 - INFO - 127.0.0.1 - - [11/Aug/2025 11:15:43] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:15:48,918 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:15:48,920 - INFO - 127.0.0.1 - - [11/Aug/2025 11:15:48] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:15:54,022 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:15:54,024 - INFO - 127.0.0.1 - - [11/Aug/2025 11:15:54] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:15:58,907 - ERROR - Events file not found at C:\Users\OrdiOne\Desktop\bot\data\events.json
+2025-08-11 11:15:58,908 - INFO - 127.0.0.1 - - [11/Aug/2025 11:15:58] "[33mGET /analyze-file HTTP/1.1[0m" 404 -
+2025-08-11 11:16:03,947 - INFO -  * Detected change in 'C:\\Users\\OrdiOne\\AppData\\Roaming\\Python\\Python312\\site-packages\\sklearn\\utils\\validation.py', reloading
+2025-08-11 11:16:03,965 - INFO -  * Detected change in 'C:\\Python312\\Lib\\multiprocessing\\dummy\\__init__.py', reloading
+2025-08-11 11:16:03,984 - INFO -  * Detected change in 'C:\\Python312\\Lib\\multiprocessing\\dummy\\connection.py', reloading
+2025-08-11 11:16:04,319 - INFO -  * Restarting with watchdog (windowsapi)
+2025-08-11 11:16:07,950 - INFO - Model loaded successfully from C:\Users\OrdiOne\Desktop\bot\Ai Model\bot_detection_model\bot_detection_model.pkl
+2025-08-11 11:16:07,950 - INFO - Requires 7 features: max_time_diff, std_time_diff, num_time_events, num_behavior_movements, events_per_sec, total_duration, avg_time_diff
+2025-08-11 11:16:07,951 - INFO - Label mapping: {0: 'human', 1: 'moderate_bot', 2: 'advanced_bot'}
+2025-08-11 11:16:07,986 - WARNING -  * Debugger is active!
+2025-08-11 11:16:07,991 - INFO -  * Debugger PIN: 109-414-890
+2025-08-11 11:16:09,178 - INFO - 127.0.0.1 - - [11/Aug/2025 11:16:09] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:16:14,069 - INFO - 127.0.0.1 - - [11/Aug/2025 11:16:14] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:16:19,085 - INFO - 127.0.0.1 - - [11/Aug/2025 11:16:19] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:16:24,085 - INFO - 127.0.0.1 - - [11/Aug/2025 11:16:24] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:16:30,148 - INFO - 127.0.0.1 - - [11/Aug/2025 11:16:30] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:16:33,241 - INFO - 127.0.0.1 - - [11/Aug/2025 11:16:33] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:16:38,260 - INFO - 127.0.0.1 - - [11/Aug/2025 11:16:38] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:16:43,234 - INFO - 127.0.0.1 - - [11/Aug/2025 11:16:43] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:16:48,227 - INFO - 127.0.0.1 - - [11/Aug/2025 11:16:48] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:16:53,294 - INFO - 127.0.0.1 - - [11/Aug/2025 11:16:53] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:16:58,267 - INFO - 127.0.0.1 - - [11/Aug/2025 11:16:58] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:17:04,056 - INFO - 127.0.0.1 - - [11/Aug/2025 11:17:04] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:17:09,055 - INFO - 127.0.0.1 - - [11/Aug/2025 11:17:09] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:17:14,054 - INFO - 127.0.0.1 - - [11/Aug/2025 11:17:14] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:17:19,033 - INFO - 127.0.0.1 - - [11/Aug/2025 11:17:19] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:17:24,045 - INFO - 127.0.0.1 - - [11/Aug/2025 11:17:24] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:17:29,049 - INFO - 127.0.0.1 - - [11/Aug/2025 11:17:29] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:17:34,113 - INFO - 127.0.0.1 - - [11/Aug/2025 11:17:34] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:17:39,136 - INFO - 127.0.0.1 - - [11/Aug/2025 11:17:39] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:17:44,119 - INFO - 127.0.0.1 - - [11/Aug/2025 11:17:44] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:17:49,108 - INFO - 127.0.0.1 - - [11/Aug/2025 11:17:49] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:17:54,105 - INFO - 127.0.0.1 - - [11/Aug/2025 11:17:54] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:18:24,144 - INFO - 127.0.0.1 - - [11/Aug/2025 11:18:24] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:19:24,140 - INFO - 127.0.0.1 - - [11/Aug/2025 11:19:24] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:20:02,286 - INFO - 127.0.0.1 - - [11/Aug/2025 11:20:02] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:20:03,286 - INFO - 127.0.0.1 - - [11/Aug/2025 11:20:03] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:20:04,735 - INFO - 127.0.0.1 - - [11/Aug/2025 11:20:04] "GET / HTTP/1.1" 200 -
+2025-08-11 11:20:05,427 - INFO - 127.0.0.1 - - [11/Aug/2025 11:20:05] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:20:10,425 - INFO - 127.0.0.1 - - [11/Aug/2025 11:20:10] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:20:15,367 - INFO - 127.0.0.1 - - [11/Aug/2025 11:20:15] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:20:20,345 - INFO - 127.0.0.1 - - [11/Aug/2025 11:20:20] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:20:25,341 - INFO - 127.0.0.1 - - [11/Aug/2025 11:20:25] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:20:30,309 - INFO - 127.0.0.1 - - [11/Aug/2025 11:20:30] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:20:35,402 - INFO - 127.0.0.1 - - [11/Aug/2025 11:20:35] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:20:40,335 - INFO - 127.0.0.1 - - [11/Aug/2025 11:20:40] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:20:45,373 - INFO - 127.0.0.1 - - [11/Aug/2025 11:20:45] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:20:50,311 - INFO - 127.0.0.1 - - [11/Aug/2025 11:20:50] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:20:55,333 - INFO - 127.0.0.1 - - [11/Aug/2025 11:20:55] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:21:00,313 - INFO - 127.0.0.1 - - [11/Aug/2025 11:21:00] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:21:05,304 - INFO - 127.0.0.1 - - [11/Aug/2025 11:21:05] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:21:11,157 - INFO - 127.0.0.1 - - [11/Aug/2025 11:21:11] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:21:16,093 - INFO - 127.0.0.1 - - [11/Aug/2025 11:21:16] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:21:21,049 - INFO - 127.0.0.1 - - [11/Aug/2025 11:21:21] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:21:25,391 - INFO - 127.0.0.1 - - [11/Aug/2025 11:21:25] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:21:30,280 - INFO - 127.0.0.1 - - [11/Aug/2025 11:21:30] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:21:36,020 - INFO - 127.0.0.1 - - [11/Aug/2025 11:21:36] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:21:41,022 - INFO - 127.0.0.1 - - [11/Aug/2025 11:21:41] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:21:46,035 - INFO - 127.0.0.1 - - [11/Aug/2025 11:21:46] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:21:51,020 - INFO - 127.0.0.1 - - [11/Aug/2025 11:21:51] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:21:56,023 - INFO - 127.0.0.1 - - [11/Aug/2025 11:21:56] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:22:01,025 - INFO - 127.0.0.1 - - [11/Aug/2025 11:22:01] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:22:06,017 - INFO - 127.0.0.1 - - [11/Aug/2025 11:22:06] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:22:11,168 - INFO - 127.0.0.1 - - [11/Aug/2025 11:22:11] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:22:16,050 - INFO - 127.0.0.1 - - [11/Aug/2025 11:22:16] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:22:21,012 - INFO - 127.0.0.1 - - [11/Aug/2025 11:22:21] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:22:26,021 - INFO - 127.0.0.1 - - [11/Aug/2025 11:22:26] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:22:31,027 - INFO - 127.0.0.1 - - [11/Aug/2025 11:22:31] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:23:24,032 - INFO - 127.0.0.1 - - [11/Aug/2025 11:23:24] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:24:24,035 - INFO - 127.0.0.1 - - [11/Aug/2025 11:24:24] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:25:24,065 - INFO - 127.0.0.1 - - [11/Aug/2025 11:25:24] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:26:24,178 - INFO - 127.0.0.1 - - [11/Aug/2025 11:26:24] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:27:24,034 - INFO - 127.0.0.1 - - [11/Aug/2025 11:27:24] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:27:38,837 - INFO -  * Detected change in 'C:\\Users\\OrdiOne\\Desktop\\bot\\app.py', reloading
+2025-08-11 11:27:38,838 - INFO -  * Detected change in 'C:\\Users\\OrdiOne\\Desktop\\bot\\app.py', reloading
+2025-08-11 11:27:39,534 - INFO -  * Restarting with watchdog (windowsapi)
+2025-08-11 11:27:42,698 - INFO - Model loaded successfully from C:\Users\OrdiOne\Desktop\bot\Ai Model\bot_detection_model\bot_detection_model.pkl
+2025-08-11 11:27:42,699 - INFO - Requires 7 features: max_time_diff, std_time_diff, num_time_events, num_behavior_movements, events_per_sec, total_duration, avg_time_diff
+2025-08-11 11:27:42,699 - INFO - Label mapping: {0: 'human', 1: 'moderate_bot', 2: 'advanced_bot'}
+2025-08-11 11:27:42,740 - WARNING -  * Debugger is active!
+2025-08-11 11:27:42,745 - INFO -  * Debugger PIN: 109-414-890
+2025-08-11 11:28:13,961 - INFO -  * Detected change in 'C:\\Users\\OrdiOne\\Desktop\\bot\\app.py', reloading
+2025-08-11 11:28:13,963 - INFO -  * Detected change in 'C:\\Users\\OrdiOne\\Desktop\\bot\\app.py', reloading
+2025-08-11 11:28:14,516 - INFO -  * Restarting with watchdog (windowsapi)
+2025-08-11 11:28:17,658 - INFO - Model loaded successfully from C:\Users\OrdiOne\Desktop\bot\Ai Model\bot_detection_model\bot_detection_model.pkl
+2025-08-11 11:28:17,658 - INFO - Requires 7 features: max_time_diff, std_time_diff, num_time_events, num_behavior_movements, events_per_sec, total_duration, avg_time_diff
+2025-08-11 11:28:17,658 - INFO - Label mapping: {0: 'human', 1: 'moderate_bot', 2: 'advanced_bot'}
+2025-08-11 11:28:17,704 - WARNING -  * Debugger is active!
+2025-08-11 11:28:17,709 - INFO -  * Debugger PIN: 109-414-890
+2025-08-11 11:28:24,040 - INFO - 127.0.0.1 - - [11/Aug/2025 11:28:24] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:29:24,047 - INFO - 127.0.0.1 - - [11/Aug/2025 11:29:24] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:29:25,481 - INFO -  * Detected change in 'C:\\Users\\OrdiOne\\Desktop\\bot\\app.py', reloading
+2025-08-11 11:29:25,482 - INFO -  * Detected change in 'C:\\Users\\OrdiOne\\Desktop\\bot\\app.py', reloading
+2025-08-11 11:29:25,984 - INFO -  * Restarting with watchdog (windowsapi)
+2025-08-11 11:29:30,148 - INFO - Model loaded successfully from C:\Users\OrdiOne\Desktop\bot\Ai Model\bot_detection_model\bot_detection_model.pkl
+2025-08-11 11:29:30,149 - INFO - Requires 7 features: max_time_diff, std_time_diff, num_time_events, num_behavior_movements, events_per_sec, total_duration, avg_time_diff
+2025-08-11 11:29:30,149 - INFO - Label mapping: {0: 'human', 1: 'moderate_bot', 2: 'advanced_bot'}
+2025-08-11 11:29:30,197 - WARNING -  * Debugger is active!
+2025-08-11 11:29:30,203 - INFO -  * Debugger PIN: 109-414-890
+2025-08-11 11:30:24,043 - INFO - 127.0.0.1 - - [11/Aug/2025 11:30:24] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:31:06,823 - INFO -  * Detected change in 'C:\\Users\\OrdiOne\\Desktop\\bot\\app.py', reloading
+2025-08-11 11:31:07,599 - INFO -  * Restarting with watchdog (windowsapi)
+2025-08-11 11:31:12,904 - INFO - Model loaded successfully from C:\Users\OrdiOne\Desktop\bot\Ai Model\bot_detection_model\bot_detection_model.pkl
+2025-08-11 11:31:12,905 - INFO - Requires 7 features: max_time_diff, std_time_diff, num_time_events, num_behavior_movements, events_per_sec, total_duration, avg_time_diff
+2025-08-11 11:31:12,905 - INFO - Label mapping: {0: 'human', 1: 'moderate_bot', 2: 'advanced_bot'}
+2025-08-11 11:31:12,960 - WARNING -  * Debugger is active!
+2025-08-11 11:31:12,969 - INFO -  * Debugger PIN: 109-414-890
+2025-08-11 11:31:19,832 - INFO -  * Detected change in 'C:\\Users\\OrdiOne\\Desktop\\bot\\app.py', reloading
+2025-08-11 11:31:20,538 - INFO -  * Restarting with watchdog (windowsapi)
+2025-08-11 11:31:24,310 - INFO - Model loaded successfully from C:\Users\OrdiOne\Desktop\bot\Ai Model\bot_detection_model\bot_detection_model.pkl
+2025-08-11 11:31:24,311 - INFO - Requires 7 features: max_time_diff, std_time_diff, num_time_events, num_behavior_movements, events_per_sec, total_duration, avg_time_diff
+2025-08-11 11:31:24,311 - INFO - Label mapping: {0: 'human', 1: 'moderate_bot', 2: 'advanced_bot'}
+2025-08-11 11:31:24,379 - WARNING -  * Debugger is active!
+2025-08-11 11:31:24,386 - INFO -  * Debugger PIN: 109-414-890
+2025-08-11 11:31:24,522 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:31:24,525 - INFO - 127.0.0.1 - - [11/Aug/2025 11:31:24] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:31:40,116 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:31:40,124 - INFO - 127.0.0.1 - - [11/Aug/2025 11:31:40] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:31:45,184 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:31:45,185 - INFO - 127.0.0.1 - - [11/Aug/2025 11:31:45] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:31:50,184 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:31:50,184 - INFO - 127.0.0.1 - - [11/Aug/2025 11:31:50] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:31:55,907 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:31:55,908 - INFO - 127.0.0.1 - - [11/Aug/2025 11:31:55] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:32:00,920 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:32:00,921 - INFO - 127.0.0.1 - - [11/Aug/2025 11:32:00] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:32:05,914 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:32:05,915 - INFO - 127.0.0.1 - - [11/Aug/2025 11:32:05] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:32:10,917 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:32:10,918 - INFO - 127.0.0.1 - - [11/Aug/2025 11:32:10] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:32:50,756 - INFO - Model loaded successfully from C:\Users\OrdiOne\Desktop\bot\Ai Model\bot_detection_model\bot_detection_model.pkl
+2025-08-11 11:32:50,756 - INFO - Requires 7 features: max_time_diff, std_time_diff, num_time_events, num_behavior_movements, events_per_sec, total_duration, avg_time_diff
+2025-08-11 11:32:50,757 - INFO - Label mapping: {0: 'human', 1: 'moderate_bot', 2: 'advanced_bot'}
+2025-08-11 11:32:52,137 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.20.10.3:5000
+2025-08-11 11:32:52,138 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-11 11:32:52,158 - INFO -  * Restarting with watchdog (windowsapi)
+2025-08-11 11:32:55,337 - INFO - Model loaded successfully from C:\Users\OrdiOne\Desktop\bot\Ai Model\bot_detection_model\bot_detection_model.pkl
+2025-08-11 11:32:55,337 - INFO - Requires 7 features: max_time_diff, std_time_diff, num_time_events, num_behavior_movements, events_per_sec, total_duration, avg_time_diff
+2025-08-11 11:32:55,338 - INFO - Label mapping: {0: 'human', 1: 'moderate_bot', 2: 'advanced_bot'}
+2025-08-11 11:32:55,379 - WARNING -  * Debugger is active!
+2025-08-11 11:32:55,386 - INFO -  * Debugger PIN: 109-414-890
+2025-08-11 11:32:55,493 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:32:55,495 - INFO - 127.0.0.1 - - [11/Aug/2025 11:32:55] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:33:02,332 - INFO - 127.0.0.1 - - [11/Aug/2025 11:33:02] "GET / HTTP/1.1" 200 -
+2025-08-11 11:33:02,895 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:33:02,910 - INFO - 127.0.0.1 - - [11/Aug/2025 11:33:02] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:33:07,863 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:33:07,864 - INFO - 127.0.0.1 - - [11/Aug/2025 11:33:07] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:33:12,865 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:33:12,866 - INFO - 127.0.0.1 - - [11/Aug/2025 11:33:12] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:33:17,863 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:33:17,863 - INFO - 127.0.0.1 - - [11/Aug/2025 11:33:17] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:33:22,882 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:33:22,883 - INFO - 127.0.0.1 - - [11/Aug/2025 11:33:22] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:33:23,907 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:33:23,908 - INFO - 127.0.0.1 - - [11/Aug/2025 11:33:23] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:33:28,057 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:33:28,059 - INFO - 127.0.0.1 - - [11/Aug/2025 11:33:28] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:33:32,863 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:33:32,864 - INFO - 127.0.0.1 - - [11/Aug/2025 11:33:32] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:33:37,916 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:33:37,917 - INFO - 127.0.0.1 - - [11/Aug/2025 11:33:37] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:33:42,911 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:33:42,911 - INFO - 127.0.0.1 - - [11/Aug/2025 11:33:42] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:33:47,911 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:33:47,911 - INFO - 127.0.0.1 - - [11/Aug/2025 11:33:47] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:33:52,917 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:33:52,917 - INFO - 127.0.0.1 - - [11/Aug/2025 11:33:52] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:33:57,868 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:33:57,870 - INFO - 127.0.0.1 - - [11/Aug/2025 11:33:57] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:34:02,878 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:34:02,879 - INFO - 127.0.0.1 - - [11/Aug/2025 11:34:02] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:34:07,869 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:34:07,870 - INFO - 127.0.0.1 - - [11/Aug/2025 11:34:07] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:34:12,876 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:34:12,877 - INFO - 127.0.0.1 - - [11/Aug/2025 11:34:12] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:34:17,874 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:34:17,875 - INFO - 127.0.0.1 - - [11/Aug/2025 11:34:17] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:34:22,869 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:34:22,869 - INFO - 127.0.0.1 - - [11/Aug/2025 11:34:22] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:34:23,911 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:34:23,912 - INFO - 127.0.0.1 - - [11/Aug/2025 11:34:23] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:34:27,877 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:34:27,877 - INFO - 127.0.0.1 - - [11/Aug/2025 11:34:27] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:34:32,876 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:34:32,877 - INFO - 127.0.0.1 - - [11/Aug/2025 11:34:32] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:34:37,870 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:34:37,871 - INFO - 127.0.0.1 - - [11/Aug/2025 11:34:37] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:34:42,865 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:34:42,866 - INFO - 127.0.0.1 - - [11/Aug/2025 11:34:42] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:34:47,865 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:34:47,865 - INFO - 127.0.0.1 - - [11/Aug/2025 11:34:47] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:34:52,877 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:34:52,878 - INFO - 127.0.0.1 - - [11/Aug/2025 11:34:52] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:34:57,868 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:34:57,868 - INFO - 127.0.0.1 - - [11/Aug/2025 11:34:57] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:35:02,875 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:35:02,875 - INFO - 127.0.0.1 - - [11/Aug/2025 11:35:02] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:35:07,868 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:35:07,870 - INFO - 127.0.0.1 - - [11/Aug/2025 11:35:07] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:35:12,870 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:35:12,871 - INFO - 127.0.0.1 - - [11/Aug/2025 11:35:12] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:35:17,873 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:35:17,873 - INFO - 127.0.0.1 - - [11/Aug/2025 11:35:17] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:35:22,867 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:35:22,869 - INFO - 127.0.0.1 - - [11/Aug/2025 11:35:22] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:35:23,908 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:35:23,910 - INFO - 127.0.0.1 - - [11/Aug/2025 11:35:23] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:35:27,874 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:35:27,874 - INFO - 127.0.0.1 - - [11/Aug/2025 11:35:27] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:35:32,870 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:35:32,870 - INFO - 127.0.0.1 - - [11/Aug/2025 11:35:32] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:35:37,874 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:35:37,876 - INFO - 127.0.0.1 - - [11/Aug/2025 11:35:37] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:35:42,531 - INFO -  * Detected change in 'C:\\Users\\OrdiOne\\Desktop\\bot\\app.py', reloading
+2025-08-11 11:35:42,532 - INFO -  * Detected change in 'C:\\Users\\OrdiOne\\Desktop\\bot\\app.py', reloading
+2025-08-11 11:35:42,534 - INFO -  * Detected change in 'C:\\Users\\OrdiOne\\Desktop\\bot\\app.py', reloading
+2025-08-11 11:35:43,130 - INFO -  * Restarting with watchdog (windowsapi)
+2025-08-11 11:35:49,602 - INFO - Model loaded successfully from C:\Users\OrdiOne\Desktop\bot\Ai Model\bot_detection_model\bot_detection_model.pkl
+2025-08-11 11:35:49,602 - INFO - Requires 7 features: max_time_diff, std_time_diff, num_time_events, num_behavior_movements, events_per_sec, total_duration, avg_time_diff
+2025-08-11 11:35:49,604 - INFO - Label mapping: {0: 'human', 1: 'moderate_bot', 2: 'advanced_bot'}
+2025-08-11 11:35:49,685 - WARNING -  * Debugger is active!
+2025-08-11 11:35:49,698 - INFO -  * Debugger PIN: 109-414-890
+2025-08-11 11:35:49,915 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:35:49,917 - INFO - 127.0.0.1 - - [11/Aug/2025 11:35:49] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:35:49,925 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:35:49,926 - INFO - 127.0.0.1 - - [11/Aug/2025 11:35:49] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:35:52,918 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:35:52,918 - INFO - 127.0.0.1 - - [11/Aug/2025 11:35:52] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:35:58,175 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:35:58,181 - INFO - 127.0.0.1 - - [11/Aug/2025 11:35:58] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:36:02,913 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:36:02,913 - INFO - 127.0.0.1 - - [11/Aug/2025 11:36:02] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:36:07,909 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:36:07,909 - INFO - 127.0.0.1 - - [11/Aug/2025 11:36:07] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:36:12,929 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:36:12,931 - INFO - 127.0.0.1 - - [11/Aug/2025 11:36:12] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:36:17,917 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:36:17,919 - INFO - 127.0.0.1 - - [11/Aug/2025 11:36:17] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:36:19,126 - INFO -  * Detected change in 'C:\\Users\\OrdiOne\\Desktop\\bot\\app.py', reloading
+2025-08-11 11:36:19,128 - INFO -  * Detected change in 'C:\\Users\\OrdiOne\\Desktop\\bot\\app.py', reloading
+2025-08-11 11:36:20,737 - INFO -  * Restarting with watchdog (windowsapi)
+2025-08-11 11:36:22,747 - CRITICAL - Security model not found at C:\Users\OrdiOne\Desktop\bot\bot_detection_model.pkl
+2025-08-11 11:39:23,562 - CRITICAL - Security model not found at C:\Users\OrdiOne\Desktop\bot\bot_detection_model.pkl
+2025-08-11 11:42:08,172 - INFO - Model loaded successfully from C:\Users\OrdiOne\Desktop\bot\Ai Model\bot_detection_model\bot_detection_model.pkl
+2025-08-11 11:42:08,174 - INFO - Requires 7 features: max_time_diff, std_time_diff, num_time_events, num_behavior_movements, events_per_sec, total_duration, avg_time_diff
+2025-08-11 11:42:08,174 - INFO - Label mapping: {0: 'human', 1: 'moderate_bot', 2: 'advanced_bot'}
+2025-08-11 11:42:09,639 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.20.10.3:5000
+2025-08-11 11:42:09,639 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-11 11:42:09,680 - INFO -  * Restarting with watchdog (windowsapi)
+2025-08-11 11:42:15,543 - INFO - Model loaded successfully from C:\Users\OrdiOne\Desktop\bot\Ai Model\bot_detection_model\bot_detection_model.pkl
+2025-08-11 11:42:15,550 - INFO - Requires 7 features: max_time_diff, std_time_diff, num_time_events, num_behavior_movements, events_per_sec, total_duration, avg_time_diff
+2025-08-11 11:42:15,550 - INFO - Label mapping: {0: 'human', 1: 'moderate_bot', 2: 'advanced_bot'}
+2025-08-11 11:42:15,618 - WARNING -  * Debugger is active!
+2025-08-11 11:42:15,623 - INFO -  * Debugger PIN: 109-414-890
+2025-08-11 11:42:23,927 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:42:23,929 - INFO - 127.0.0.1 - - [11/Aug/2025 11:42:23] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:42:36,891 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:42:36,915 - INFO - 127.0.0.1 - - [11/Aug/2025 11:42:36] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:42:39,382 - INFO - 127.0.0.1 - - [11/Aug/2025 11:42:39] "GET / HTTP/1.1" 200 -
+2025-08-11 11:42:39,542 - INFO - 127.0.0.1 - - [11/Aug/2025 11:42:39] "GET / HTTP/1.1" 200 -
+2025-08-11 11:42:40,204 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:42:40,214 - INFO - 127.0.0.1 - - [11/Aug/2025 11:42:40] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:42:40,696 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:42:40,696 - INFO - 127.0.0.1 - - [11/Aug/2025 11:42:40] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:42:45,197 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:42:45,197 - INFO - 127.0.0.1 - - [11/Aug/2025 11:42:45] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:42:45,913 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:42:45,913 - INFO - 127.0.0.1 - - [11/Aug/2025 11:42:45] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:42:50,191 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:42:50,192 - INFO - 127.0.0.1 - - [11/Aug/2025 11:42:50] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:42:50,915 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:42:50,918 - INFO - 127.0.0.1 - - [11/Aug/2025 11:42:50] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:42:55,193 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:42:55,193 - INFO - 127.0.0.1 - - [11/Aug/2025 11:42:55] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:42:55,924 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:42:55,925 - INFO - 127.0.0.1 - - [11/Aug/2025 11:42:55] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:43:00,922 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:43:00,925 - INFO - 127.0.0.1 - - [11/Aug/2025 11:43:00] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:43:00,937 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:43:00,942 - INFO - 127.0.0.1 - - [11/Aug/2025 11:43:00] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:43:05,930 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:43:05,932 - INFO - 127.0.0.1 - - [11/Aug/2025 11:43:05] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:43:05,944 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:43:05,948 - INFO - 127.0.0.1 - - [11/Aug/2025 11:43:05] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:43:10,923 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:43:10,925 - INFO - 127.0.0.1 - - [11/Aug/2025 11:43:10] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:43:10,940 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:43:10,942 - INFO - 127.0.0.1 - - [11/Aug/2025 11:43:10] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:43:15,650 - INFO -  * Detected change in 'C:\\Users\\OrdiOne\\Desktop\\bot\\detect_bot.py', reloading
+2025-08-11 11:43:15,662 - INFO -  * Detected change in 'C:\\Users\\OrdiOne\\Desktop\\bot\\Ai Model\\bot_detection_model\\bot_detection_model.zip', reloading
+2025-08-11 11:43:15,920 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:43:15,920 - INFO - 127.0.0.1 - - [11/Aug/2025 11:43:15] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:43:15,936 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:43:15,938 - INFO - 127.0.0.1 - - [11/Aug/2025 11:43:15] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:43:16,889 - INFO -  * Restarting with watchdog (windowsapi)
+2025-08-11 11:43:25,106 - INFO - Model loaded successfully from C:\Users\OrdiOne\Desktop\bot\Ai Model\bot_detection_model\bot_detection_model.pkl
+2025-08-11 11:43:25,108 - INFO - Requires 7 features: max_time_diff, std_time_diff, num_time_events, num_behavior_movements, events_per_sec, total_duration, avg_time_diff
+2025-08-11 11:43:25,110 - INFO - Label mapping: {0: 'human', 1: 'moderate_bot', 2: 'advanced_bot'}
+2025-08-11 11:43:25,256 - WARNING -  * Debugger is active!
+2025-08-11 11:43:25,266 - INFO -  * Debugger PIN: 109-414-890
+2025-08-11 11:43:25,495 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:43:25,497 - INFO - 127.0.0.1 - - [11/Aug/2025 11:43:25] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:43:25,518 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:43:25,531 - INFO - 127.0.0.1 - - [11/Aug/2025 11:43:25] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:43:25,915 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:43:25,917 - INFO - 127.0.0.1 - - [11/Aug/2025 11:43:25] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:43:25,932 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:43:25,941 - INFO - 127.0.0.1 - - [11/Aug/2025 11:43:25] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:43:30,927 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:43:30,931 - INFO - 127.0.0.1 - - [11/Aug/2025 11:43:30] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:43:30,950 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:43:30,952 - INFO - 127.0.0.1 - - [11/Aug/2025 11:43:30] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:43:35,925 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:43:35,926 - INFO - 127.0.0.1 - - [11/Aug/2025 11:43:35] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:43:35,944 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:43:35,946 - INFO - 127.0.0.1 - - [11/Aug/2025 11:43:35] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:43:36,311 - INFO -  * Detected change in 'C:\\Users\\OrdiOne\\Desktop\\bot\\app.py', reloading
+2025-08-11 11:43:36,316 - INFO -  * Detected change in 'C:\\Users\\OrdiOne\\Desktop\\bot\\app.py', reloading
+2025-08-11 11:43:37,137 - INFO -  * Restarting with watchdog (windowsapi)
+2025-08-11 11:43:44,805 - INFO - Model loaded successfully from C:\Users\OrdiOne\Desktop\bot\Ai Model\bot_detection_model\bot_detection_model.pkl
+2025-08-11 11:43:44,805 - INFO - Requires 7 features: max_time_diff, std_time_diff, num_time_events, num_behavior_movements, events_per_sec, total_duration, avg_time_diff
+2025-08-11 11:43:44,806 - INFO - Label mapping: {0: 'human', 1: 'moderate_bot', 2: 'advanced_bot'}
+2025-08-11 11:43:44,871 - WARNING -  * Debugger is active!
+2025-08-11 11:43:44,881 - INFO -  * Debugger PIN: 109-414-890
+2025-08-11 11:43:45,036 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:43:45,036 - INFO - 127.0.0.1 - - [11/Aug/2025 11:43:45] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:43:45,049 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:43:45,049 - INFO - 127.0.0.1 - - [11/Aug/2025 11:43:45] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:43:45,188 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:43:45,188 - INFO - 127.0.0.1 - - [11/Aug/2025 11:43:45] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:43:45,933 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:43:45,938 - INFO - 127.0.0.1 - - [11/Aug/2025 11:43:45] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:43:50,194 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:43:50,194 - INFO - 127.0.0.1 - - [11/Aug/2025 11:43:50] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:43:50,933 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:43:50,937 - INFO - 127.0.0.1 - - [11/Aug/2025 11:43:50] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:43:55,192 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:43:55,198 - INFO - 127.0.0.1 - - [11/Aug/2025 11:43:55] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:43:55,916 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:43:55,916 - INFO - 127.0.0.1 - - [11/Aug/2025 11:43:55] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:44:00,933 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:44:00,938 - INFO - 127.0.0.1 - - [11/Aug/2025 11:44:00] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:44:00,953 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:44:00,956 - INFO - 127.0.0.1 - - [11/Aug/2025 11:44:00] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:44:05,927 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:44:05,930 - INFO - 127.0.0.1 - - [11/Aug/2025 11:44:05] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:44:05,948 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:44:05,950 - INFO - 127.0.0.1 - - [11/Aug/2025 11:44:05] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:44:10,915 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:44:10,921 - INFO - 127.0.0.1 - - [11/Aug/2025 11:44:10] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:44:10,934 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:44:10,938 - INFO - 127.0.0.1 - - [11/Aug/2025 11:44:10] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:44:15,922 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:44:15,926 - INFO - 127.0.0.1 - - [11/Aug/2025 11:44:15] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:44:15,937 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:44:15,937 - INFO - 127.0.0.1 - - [11/Aug/2025 11:44:15] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:44:20,918 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:44:20,922 - INFO - 127.0.0.1 - - [11/Aug/2025 11:44:20] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:44:20,936 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:44:20,938 - INFO - 127.0.0.1 - - [11/Aug/2025 11:44:20] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:44:25,925 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:44:25,927 - INFO - 127.0.0.1 - - [11/Aug/2025 11:44:25] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:44:25,939 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:44:25,941 - INFO - 127.0.0.1 - - [11/Aug/2025 11:44:25] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:44:30,929 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:44:30,933 - INFO - 127.0.0.1 - - [11/Aug/2025 11:44:30] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:44:30,946 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:44:30,950 - INFO - 127.0.0.1 - - [11/Aug/2025 11:44:30] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:44:35,924 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:44:35,927 - INFO - 127.0.0.1 - - [11/Aug/2025 11:44:35] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:44:35,941 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:44:35,941 - INFO - 127.0.0.1 - - [11/Aug/2025 11:44:35] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:44:40,944 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:44:40,945 - INFO - 127.0.0.1 - - [11/Aug/2025 11:44:40] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:44:40,963 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:44:40,966 - INFO - 127.0.0.1 - - [11/Aug/2025 11:44:40] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:44:45,914 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:44:45,914 - INFO - 127.0.0.1 - - [11/Aug/2025 11:44:45] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:44:45,930 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:44:45,931 - INFO - 127.0.0.1 - - [11/Aug/2025 11:44:45] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:44:50,995 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:44:51,003 - INFO - 127.0.0.1 - - [11/Aug/2025 11:44:51] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:44:51,060 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:44:51,066 - INFO - 127.0.0.1 - - [11/Aug/2025 11:44:51] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:44:55,922 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:44:55,922 - INFO - 127.0.0.1 - - [11/Aug/2025 11:44:55] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:44:55,934 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:44:55,939 - INFO - 127.0.0.1 - - [11/Aug/2025 11:44:55] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:45:00,914 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:45:00,919 - INFO - 127.0.0.1 - - [11/Aug/2025 11:45:00] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:45:06,755 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:45:06,765 - INFO - 127.0.0.1 - - [11/Aug/2025 11:45:06] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:45:10,918 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:45:10,920 - INFO - 127.0.0.1 - - [11/Aug/2025 11:45:10] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:45:15,925 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:45:15,926 - INFO - 127.0.0.1 - - [11/Aug/2025 11:45:15] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:45:20,390 - INFO -  * Detected change in 'C:\\Users\\OrdiOne\\Desktop\\bot\\app.py', reloading
+2025-08-11 11:45:20,392 - INFO -  * Detected change in 'C:\\Users\\OrdiOne\\Desktop\\bot\\app.py', reloading
+2025-08-11 11:45:20,394 - INFO -  * Detected change in 'C:\\Users\\OrdiOne\\Desktop\\bot\\app.py', reloading
+2025-08-11 11:45:21,270 - INFO -  * Restarting with watchdog (windowsapi)
+2025-08-11 11:45:27,569 - INFO - Model loaded successfully from C:\Users\OrdiOne\Desktop\bot\Ai Model\bot_detection_model\bot_detection_model.pkl
+2025-08-11 11:45:27,569 - INFO - Requires 7 features: max_time_diff, std_time_diff, num_time_events, num_behavior_movements, events_per_sec, total_duration, avg_time_diff
+2025-08-11 11:45:27,569 - INFO - Label mapping: {0: 'human', 1: 'moderate_bot', 2: 'advanced_bot'}
+2025-08-11 11:45:27,672 - WARNING -  * Debugger is active!
+2025-08-11 11:45:27,686 - INFO -  * Debugger PIN: 109-414-890
+2025-08-11 11:45:28,029 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:45:28,033 - INFO - 127.0.0.1 - - [11/Aug/2025 11:45:28] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:45:28,062 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:45:28,064 - INFO - 127.0.0.1 - - [11/Aug/2025 11:45:28] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:45:28,086 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:45:28,103 - INFO - 127.0.0.1 - - [11/Aug/2025 11:45:28] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:45:30,807 - INFO -  * Detected change in 'C:\\Users\\OrdiOne\\Desktop\\bot\\app.py', reloading
+2025-08-11 11:45:30,858 - INFO -  * Detected change in 'C:\\Users\\OrdiOne\\Desktop\\bot\\app.py', reloading
+2025-08-11 11:45:30,866 - INFO -  * Detected change in 'C:\\Users\\OrdiOne\\Desktop\\bot\\app.py', reloading
+2025-08-11 11:45:30,925 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:45:30,930 - INFO - 127.0.0.1 - - [11/Aug/2025 11:45:30] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:45:32,047 - INFO -  * Restarting with watchdog (windowsapi)
+2025-08-11 11:45:36,797 - INFO - Model loaded successfully from C:\Users\OrdiOne\Desktop\bot\Ai Model\bot_detection_model\bot_detection_model.pkl
+2025-08-11 11:45:36,797 - INFO - Requires 7 features: max_time_diff, std_time_diff, num_time_events, num_behavior_movements, events_per_sec, total_duration, avg_time_diff
+2025-08-11 11:45:36,798 - INFO - Label mapping: {0: 'human', 1: 'moderate_bot', 2: 'advanced_bot'}
+2025-08-11 11:45:36,861 - WARNING -  * Debugger is active!
+2025-08-11 11:45:36,872 - INFO -  * Debugger PIN: 109-414-890
+2025-08-11 11:45:37,026 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:45:37,026 - INFO - 127.0.0.1 - - [11/Aug/2025 11:45:37] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:45:40,910 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:45:40,910 - INFO - 127.0.0.1 - - [11/Aug/2025 11:45:40] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:45:45,909 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:45:45,910 - INFO - 127.0.0.1 - - [11/Aug/2025 11:45:45] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:45:50,917 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:45:50,918 - INFO - 127.0.0.1 - - [11/Aug/2025 11:45:50] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:45:54,154 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:45:54,164 - INFO - 127.0.0.1 - - [11/Aug/2025 11:45:54] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:45:55,189 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:45:55,191 - INFO - 127.0.0.1 - - [11/Aug/2025 11:45:55] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:45:55,922 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:45:55,928 - INFO - 127.0.0.1 - - [11/Aug/2025 11:45:55] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:45:56,942 - INFO - 127.0.0.1 - - [11/Aug/2025 11:45:56] "GET / HTTP/1.1" 200 -
+2025-08-11 11:45:57,064 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:45:57,066 - INFO - 127.0.0.1 - - [11/Aug/2025 11:45:57] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:46:00,925 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:46:00,925 - INFO - 127.0.0.1 - - [11/Aug/2025 11:46:00] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:46:02,927 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:46:02,928 - INFO - 127.0.0.1 - - [11/Aug/2025 11:46:02] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:46:14,451 - INFO - Model loaded successfully from C:\Users\OrdiOne\Desktop\bot\Ai Model\bot_detection_model\bot_detection_model.pkl
+2025-08-11 11:46:14,451 - INFO - Requires 7 features: max_time_diff, std_time_diff, num_time_events, num_behavior_movements, events_per_sec, total_duration, avg_time_diff
+2025-08-11 11:46:14,453 - INFO - Label mapping: {0: 'human', 1: 'moderate_bot', 2: 'advanced_bot'}
+2025-08-11 11:46:15,857 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.20.10.3:5000
+2025-08-11 11:46:15,857 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-11 11:46:15,882 - INFO -  * Restarting with watchdog (windowsapi)
+2025-08-11 11:46:21,410 - INFO - Model loaded successfully from C:\Users\OrdiOne\Desktop\bot\Ai Model\bot_detection_model\bot_detection_model.pkl
+2025-08-11 11:46:21,410 - INFO - Requires 7 features: max_time_diff, std_time_diff, num_time_events, num_behavior_movements, events_per_sec, total_duration, avg_time_diff
+2025-08-11 11:46:21,412 - INFO - Label mapping: {0: 'human', 1: 'moderate_bot', 2: 'advanced_bot'}
+2025-08-11 11:46:21,463 - WARNING -  * Debugger is active!
+2025-08-11 11:46:21,468 - INFO -  * Debugger PIN: 109-414-890
+2025-08-11 11:46:21,635 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:46:21,638 - INFO - 127.0.0.1 - - [11/Aug/2025 11:46:21] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:46:36,843 - INFO - 127.0.0.1 - - [11/Aug/2025 11:46:36] "GET / HTTP/1.1" 200 -
+2025-08-11 11:46:38,603 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:46:38,716 - INFO - 127.0.0.1 - - [11/Aug/2025 11:46:38] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:46:43,617 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:46:43,622 - INFO - 127.0.0.1 - - [11/Aug/2025 11:46:43] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:46:48,926 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:46:48,928 - INFO - 127.0.0.1 - - [11/Aug/2025 11:46:48] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:46:50,034 - INFO -  * Detected change in 'C:\\Users\\OrdiOne\\Desktop\\bot\\app.py', reloading
+2025-08-11 11:46:50,038 - INFO -  * Detected change in 'C:\\Users\\OrdiOne\\Desktop\\bot\\app.py', reloading
+2025-08-11 11:46:50,804 - INFO -  * Restarting with watchdog (windowsapi)
+2025-08-11 11:46:59,003 - INFO - Model loaded successfully from C:\Users\OrdiOne\Desktop\bot\Ai Model\bot_detection_model\bot_detection_model.pkl
+2025-08-11 11:46:59,003 - INFO - Requires 7 features: max_time_diff, std_time_diff, num_time_events, num_behavior_movements, events_per_sec, total_duration, avg_time_diff
+2025-08-11 11:46:59,003 - INFO - Label mapping: {0: 'human', 1: 'moderate_bot', 2: 'advanced_bot'}
+2025-08-11 11:46:59,066 - WARNING -  * Debugger is active!
+2025-08-11 11:46:59,072 - INFO -  * Debugger PIN: 109-414-890
+2025-08-11 11:46:59,224 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:46:59,225 - INFO - 127.0.0.1 - - [11/Aug/2025 11:46:59] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:46:59,232 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:46:59,232 - INFO - 127.0.0.1 - - [11/Aug/2025 11:46:59] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:47:03,933 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:47:03,935 - INFO - 127.0.0.1 - - [11/Aug/2025 11:47:03] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:47:08,933 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:47:08,933 - INFO - 127.0.0.1 - - [11/Aug/2025 11:47:08] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:47:13,911 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:47:13,911 - INFO - 127.0.0.1 - - [11/Aug/2025 11:47:13] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:47:18,928 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:47:18,932 - INFO - 127.0.0.1 - - [11/Aug/2025 11:47:18] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:47:23,918 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:47:23,919 - INFO - 127.0.0.1 - - [11/Aug/2025 11:47:23] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:47:28,913 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:47:28,913 - INFO - 127.0.0.1 - - [11/Aug/2025 11:47:28] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:47:33,913 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:47:33,913 - INFO - 127.0.0.1 - - [11/Aug/2025 11:47:33] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:47:38,916 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:47:38,916 - INFO - 127.0.0.1 - - [11/Aug/2025 11:47:38] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:48:07,345 - INFO - Model loaded successfully from C:\Users\OrdiOne\Desktop\bot\Ai Model\bot_detection_model\bot_detection_model.pkl
+2025-08-11 11:48:07,345 - INFO - Requires 7 features: max_time_diff, std_time_diff, num_time_events, num_behavior_movements, events_per_sec, total_duration, avg_time_diff
+2025-08-11 11:48:07,345 - INFO - Label mapping: {0: 'human', 1: 'moderate_bot', 2: 'advanced_bot'}
+2025-08-11 11:48:08,865 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.20.10.3:5000
+2025-08-11 11:48:08,866 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-11 11:48:08,886 - INFO -  * Restarting with watchdog (windowsapi)
+2025-08-11 11:48:13,453 - INFO - Model loaded successfully from C:\Users\OrdiOne\Desktop\bot\Ai Model\bot_detection_model\bot_detection_model.pkl
+2025-08-11 11:48:13,453 - INFO - Requires 7 features: max_time_diff, std_time_diff, num_time_events, num_behavior_movements, events_per_sec, total_duration, avg_time_diff
+2025-08-11 11:48:13,453 - INFO - Label mapping: {0: 'human', 1: 'moderate_bot', 2: 'advanced_bot'}
+2025-08-11 11:48:13,546 - WARNING -  * Debugger is active!
+2025-08-11 11:48:13,561 - INFO -  * Debugger PIN: 109-414-890
+2025-08-11 11:48:16,424 - INFO - 127.0.0.1 - - [11/Aug/2025 11:48:16] "GET / HTTP/1.1" 200 -
+2025-08-11 11:48:16,952 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:48:17,008 - INFO - 127.0.0.1 - - [11/Aug/2025 11:48:17] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:48:21,940 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:48:21,940 - INFO - 127.0.0.1 - - [11/Aug/2025 11:48:21] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:48:26,942 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:48:26,942 - INFO - 127.0.0.1 - - [11/Aug/2025 11:48:26] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:48:31,942 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:48:31,942 - INFO - 127.0.0.1 - - [11/Aug/2025 11:48:31] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:48:36,953 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:48:36,953 - INFO - 127.0.0.1 - - [11/Aug/2025 11:48:36] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:48:41,941 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:48:41,942 - INFO - 127.0.0.1 - - [11/Aug/2025 11:48:41] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:48:46,948 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:48:46,949 - INFO - 127.0.0.1 - - [11/Aug/2025 11:48:46] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:48:51,950 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:48:51,951 - INFO - 127.0.0.1 - - [11/Aug/2025 11:48:51] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:48:56,946 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:48:56,947 - INFO - 127.0.0.1 - - [11/Aug/2025 11:48:56] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:49:02,911 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:49:02,911 - INFO - 127.0.0.1 - - [11/Aug/2025 11:49:02] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:49:07,915 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:49:07,917 - INFO - 127.0.0.1 - - [11/Aug/2025 11:49:07] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:49:13,237 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:49:13,240 - INFO - 127.0.0.1 - - [11/Aug/2025 11:49:13] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:49:17,920 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:49:17,924 - INFO - 127.0.0.1 - - [11/Aug/2025 11:49:17] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:49:21,947 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:49:21,954 - INFO - 127.0.0.1 - - [11/Aug/2025 11:49:21] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:49:27,929 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:49:27,931 - INFO - 127.0.0.1 - - [11/Aug/2025 11:49:27] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:49:32,912 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:49:32,912 - INFO - 127.0.0.1 - - [11/Aug/2025 11:49:32] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:49:36,013 - INFO -  * Detected change in 'C:\\Users\\OrdiOne\\Desktop\\bot\\simple_test.py', reloading
+2025-08-11 11:49:36,016 - INFO -  * Detected change in 'C:\\Users\\OrdiOne\\Desktop\\bot\\simple_test.py', reloading
+2025-08-11 11:49:37,785 - INFO -  * Restarting with watchdog (windowsapi)
+2025-08-11 11:49:46,791 - INFO - Model loaded successfully from C:\Users\OrdiOne\Desktop\bot\Ai Model\bot_detection_model\bot_detection_model.pkl
+2025-08-11 11:49:46,791 - INFO - Requires 7 features: max_time_diff, std_time_diff, num_time_events, num_behavior_movements, events_per_sec, total_duration, avg_time_diff
+2025-08-11 11:49:46,791 - INFO - Label mapping: {0: 'human', 1: 'moderate_bot', 2: 'advanced_bot'}
+2025-08-11 11:49:46,846 - WARNING -  * Debugger is active!
+2025-08-11 11:49:46,858 - INFO -  * Debugger PIN: 109-414-890
+2025-08-11 11:49:47,020 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:49:47,020 - INFO - 127.0.0.1 - - [11/Aug/2025 11:49:47] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:49:47,034 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:49:47,037 - INFO - 127.0.0.1 - - [11/Aug/2025 11:49:47] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:49:47,917 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:49:47,919 - INFO - 127.0.0.1 - - [11/Aug/2025 11:49:47] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:49:52,907 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:49:52,907 - INFO - 127.0.0.1 - - [11/Aug/2025 11:49:52] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:49:57,913 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:49:57,913 - INFO - 127.0.0.1 - - [11/Aug/2025 11:49:57] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:50:02,908 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:50:02,908 - INFO - 127.0.0.1 - - [11/Aug/2025 11:50:02] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:50:04,746 - INFO -  * Detected change in 'C:\\Users\\OrdiOne\\Desktop\\bot\\app.py', reloading
+2025-08-11 11:50:04,750 - INFO -  * Detected change in 'C:\\Users\\OrdiOne\\Desktop\\bot\\app.py', reloading
+2025-08-11 11:50:05,034 - INFO -  * Detected change in 'C:\\Users\\OrdiOne\\Desktop\\bot\\bot_detection_model\\app.py', reloading
+2025-08-11 11:50:05,791 - INFO -  * Restarting with watchdog (windowsapi)
+2025-08-11 11:50:16,374 - INFO - Model loaded successfully from C:\Users\OrdiOne\Desktop\bot\Ai Model\bot_detection_model\bot_detection_model.pkl
+2025-08-11 11:50:16,374 - INFO - Requires 7 features: max_time_diff, std_time_diff, num_time_events, num_behavior_movements, events_per_sec, total_duration, avg_time_diff
+2025-08-11 11:50:16,374 - INFO - Label mapping: {0: 'human', 1: 'moderate_bot', 2: 'advanced_bot'}
+2025-08-11 11:50:16,469 - WARNING -  * Debugger is active!
+2025-08-11 11:50:16,481 - INFO -  * Debugger PIN: 109-414-890
+2025-08-11 11:50:16,719 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:50:16,725 - INFO - 127.0.0.1 - - [11/Aug/2025 11:50:16] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:50:16,741 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:50:16,744 - INFO - 127.0.0.1 - - [11/Aug/2025 11:50:16] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:50:17,923 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:50:17,924 - INFO - 127.0.0.1 - - [11/Aug/2025 11:50:17] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:50:22,006 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:50:22,006 - INFO - 127.0.0.1 - - [11/Aug/2025 11:50:22] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:50:26,943 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:50:26,945 - INFO - 127.0.0.1 - - [11/Aug/2025 11:50:26] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:50:31,946 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:50:31,946 - INFO - 127.0.0.1 - - [11/Aug/2025 11:50:31] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:50:37,924 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:50:37,927 - INFO - 127.0.0.1 - - [11/Aug/2025 11:50:37] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:50:42,919 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:50:42,919 - INFO - 127.0.0.1 - - [11/Aug/2025 11:50:42] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:50:47,914 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:50:47,914 - INFO - 127.0.0.1 - - [11/Aug/2025 11:50:47] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:50:52,918 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:50:52,919 - INFO - 127.0.0.1 - - [11/Aug/2025 11:50:52] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:50:57,915 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:50:57,915 - INFO - 127.0.0.1 - - [11/Aug/2025 11:50:57] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:51:02,923 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:51:02,923 - INFO - 127.0.0.1 - - [11/Aug/2025 11:51:02] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:51:07,991 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:51:07,997 - INFO - 127.0.0.1 - - [11/Aug/2025 11:51:07] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:51:12,936 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:51:12,936 - INFO - 127.0.0.1 - - [11/Aug/2025 11:51:12] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:51:17,198 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:51:17,208 - INFO - 127.0.0.1 - - [11/Aug/2025 11:51:17] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:51:22,921 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:51:22,923 - INFO - 127.0.0.1 - - [11/Aug/2025 11:51:22] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:51:27,913 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:51:27,918 - INFO - 127.0.0.1 - - [11/Aug/2025 11:51:27] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:51:32,940 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:51:32,942 - INFO - 127.0.0.1 - - [11/Aug/2025 11:51:32] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:52:23,924 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:52:23,926 - INFO - 127.0.0.1 - - [11/Aug/2025 11:52:23] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:52:57,673 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:52:57,676 - INFO - 127.0.0.1 - - [11/Aug/2025 11:52:57] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:53:01,942 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:53:01,946 - INFO - 127.0.0.1 - - [11/Aug/2025 11:53:01] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:53:07,908 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:53:07,908 - INFO - 127.0.0.1 - - [11/Aug/2025 11:53:07] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:53:12,923 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:53:12,924 - INFO - 127.0.0.1 - - [11/Aug/2025 11:53:12] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:53:17,171 - INFO -  * Detected change in 'C:\\Users\\OrdiOne\\Desktop\\bot\\bot_detection_model\\app.py', reloading
+2025-08-11 11:53:17,171 - INFO -  * Detected change in 'C:\\Users\\OrdiOne\\Desktop\\bot\\bot_detection_model\\app.py', reloading
+2025-08-11 11:53:17,175 - INFO -  * Detected change in 'C:\\Users\\OrdiOne\\Desktop\\bot\\bot_detection_model\\app.py', reloading
+2025-08-11 11:53:17,998 - INFO -  * Restarting with watchdog (windowsapi)
+2025-08-11 11:53:25,678 - INFO - Model loaded successfully from C:\Users\OrdiOne\Desktop\bot\Ai Model\bot_detection_model\bot_detection_model.pkl
+2025-08-11 11:53:25,678 - INFO - Requires 7 features: max_time_diff, std_time_diff, num_time_events, num_behavior_movements, events_per_sec, total_duration, avg_time_diff
+2025-08-11 11:53:25,678 - INFO - Label mapping: {0: 'human', 1: 'moderate_bot', 2: 'advanced_bot'}
+2025-08-11 11:53:25,763 - WARNING -  * Debugger is active!
+2025-08-11 11:53:25,776 - INFO -  * Debugger PIN: 109-414-890
+2025-08-11 11:53:25,988 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:53:25,988 - INFO - 127.0.0.1 - - [11/Aug/2025 11:53:25] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:53:26,001 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:53:26,001 - INFO - 127.0.0.1 - - [11/Aug/2025 11:53:26] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:53:28,004 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:53:28,004 - INFO - 127.0.0.1 - - [11/Aug/2025 11:53:28] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:53:32,918 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:53:32,923 - INFO - 127.0.0.1 - - [11/Aug/2025 11:53:32] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:53:37,925 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:53:37,927 - INFO - 127.0.0.1 - - [11/Aug/2025 11:53:37] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:53:42,920 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:53:42,922 - INFO - 127.0.0.1 - - [11/Aug/2025 11:53:42] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:53:46,941 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:53:46,942 - INFO - 127.0.0.1 - - [11/Aug/2025 11:53:46] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:53:52,918 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:53:52,918 - INFO - 127.0.0.1 - - [11/Aug/2025 11:53:52] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:53:56,939 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:53:56,940 - INFO - 127.0.0.1 - - [11/Aug/2025 11:53:56] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:54:02,930 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:54:02,931 - INFO - 127.0.0.1 - - [11/Aug/2025 11:54:02] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:54:07,915 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:54:07,915 - INFO - 127.0.0.1 - - [11/Aug/2025 11:54:07] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:54:12,918 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:54:12,918 - INFO - 127.0.0.1 - - [11/Aug/2025 11:54:12] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:54:48,714 - INFO - Model loaded successfully from C:\Users\OrdiOne\Desktop\bot\Ai Model\bot_detection_model\bot_detection_model.pkl
+2025-08-11 11:54:48,716 - INFO - Requires 7 features: max_time_diff, std_time_diff, num_time_events, num_behavior_movements, events_per_sec, total_duration, avg_time_diff
+2025-08-11 11:54:48,716 - INFO - Label mapping: {0: 'human', 1: 'moderate_bot', 2: 'advanced_bot'}
+2025-08-11 11:54:50,170 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.20.10.3:5000
+2025-08-11 11:54:50,172 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-11 11:54:50,210 - INFO -  * Restarting with watchdog (windowsapi)
+2025-08-11 11:54:56,466 - INFO - Model loaded successfully from C:\Users\OrdiOne\Desktop\bot\Ai Model\bot_detection_model\bot_detection_model.pkl
+2025-08-11 11:54:56,466 - INFO - Requires 7 features: max_time_diff, std_time_diff, num_time_events, num_behavior_movements, events_per_sec, total_duration, avg_time_diff
+2025-08-11 11:54:56,470 - INFO - Label mapping: {0: 'human', 1: 'moderate_bot', 2: 'advanced_bot'}
+2025-08-11 11:54:56,514 - WARNING -  * Debugger is active!
+2025-08-11 11:54:56,524 - INFO -  * Debugger PIN: 109-414-890
+2025-08-11 11:55:01,150 - INFO - 127.0.0.1 - - [11/Aug/2025 11:55:01] "GET / HTTP/1.1" 200 -
+2025-08-11 11:55:01,615 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:55:01,629 - INFO - 127.0.0.1 - - [11/Aug/2025 11:55:01] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:55:06,614 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:55:06,617 - INFO - 127.0.0.1 - - [11/Aug/2025 11:55:06] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:55:11,915 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:55:11,916 - INFO - 127.0.0.1 - - [11/Aug/2025 11:55:11] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:55:16,908 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:55:16,911 - INFO - 127.0.0.1 - - [11/Aug/2025 11:55:16] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:55:21,919 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:55:21,927 - INFO - 127.0.0.1 - - [11/Aug/2025 11:55:21] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:55:26,628 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:55:26,629 - INFO - 127.0.0.1 - - [11/Aug/2025 11:55:26] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:55:31,615 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:55:31,617 - INFO - 127.0.0.1 - - [11/Aug/2025 11:55:31] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:55:36,917 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:55:36,919 - INFO - 127.0.0.1 - - [11/Aug/2025 11:55:36] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:55:41,756 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:55:41,757 - INFO - 127.0.0.1 - - [11/Aug/2025 11:55:41] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:55:46,615 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:55:46,615 - INFO - 127.0.0.1 - - [11/Aug/2025 11:55:46] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:55:50,757 - INFO - 127.0.0.1 - - [11/Aug/2025 11:55:50] "GET / HTTP/1.1" 200 -
+2025-08-11 11:55:50,875 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:55:50,875 - INFO - 127.0.0.1 - - [11/Aug/2025 11:55:50] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:55:53,622 - INFO - 127.0.0.1 - - [11/Aug/2025 11:55:53] "GET / HTTP/1.1" 200 -
+2025-08-11 11:55:53,747 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:55:53,747 - INFO - 127.0.0.1 - - [11/Aug/2025 11:55:53] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:55:58,744 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:55:58,745 - INFO - 127.0.0.1 - - [11/Aug/2025 11:55:58] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:56:03,910 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:56:03,913 - INFO - 127.0.0.1 - - [11/Aug/2025 11:56:03] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:56:08,911 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:56:08,911 - INFO - 127.0.0.1 - - [11/Aug/2025 11:56:08] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:56:13,912 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:56:13,912 - INFO - 127.0.0.1 - - [11/Aug/2025 11:56:13] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:56:19,322 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:56:19,330 - INFO - 127.0.0.1 - - [11/Aug/2025 11:56:19] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:56:23,944 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:56:23,946 - INFO - 127.0.0.1 - - [11/Aug/2025 11:56:23] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:56:28,920 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:56:28,922 - INFO - 127.0.0.1 - - [11/Aug/2025 11:56:28] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:56:33,917 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:56:33,921 - INFO - 127.0.0.1 - - [11/Aug/2025 11:56:33] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:56:38,916 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:56:38,922 - INFO - 127.0.0.1 - - [11/Aug/2025 11:56:38] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:56:43,928 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:56:43,928 - INFO - 127.0.0.1 - - [11/Aug/2025 11:56:43] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:56:49,035 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:56:49,057 - INFO - 127.0.0.1 - - [11/Aug/2025 11:56:49] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:56:53,912 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:56:53,912 - INFO - 127.0.0.1 - - [11/Aug/2025 11:56:53] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:57:23,921 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:57:23,924 - INFO - 127.0.0.1 - - [11/Aug/2025 11:57:23] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:57:45,033 - ERROR - Analysis from file failed: Failed to parse events file: No recent events found (all events are older than 1 hour)
+2025-08-11 11:57:45,041 - INFO - 127.0.0.1 - - [11/Aug/2025 11:57:45] "[35m[1mGET /analyze-file HTTP/1.1[0m" 500 -
+2025-08-11 11:57:48,904 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 11:57:49,132 - INFO - 127.0.0.1 - - [11/Aug/2025 11:57:49] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:57:53,741 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 11:57:53,905 - INFO - 127.0.0.1 - - [11/Aug/2025 11:57:53] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:57:58,746 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 11:57:58,968 - INFO - 127.0.0.1 - - [11/Aug/2025 11:57:58] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:58:03,740 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 11:58:03,992 - INFO - 127.0.0.1 - - [11/Aug/2025 11:58:03] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:58:08,910 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 11:58:09,188 - INFO - 127.0.0.1 - - [11/Aug/2025 11:58:09] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:58:13,918 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 11:58:14,152 - INFO - 127.0.0.1 - - [11/Aug/2025 11:58:14] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:58:18,913 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 11:58:19,215 - INFO - 127.0.0.1 - - [11/Aug/2025 11:58:19] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:58:23,750 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 11:58:23,901 - INFO - 127.0.0.1 - - [11/Aug/2025 11:58:23] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:58:28,919 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 11:58:29,175 - INFO - 127.0.0.1 - - [11/Aug/2025 11:58:29] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:58:33,909 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 11:58:34,081 - INFO - 127.0.0.1 - - [11/Aug/2025 11:58:34] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:58:38,912 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 11:58:39,100 - INFO - 127.0.0.1 - - [11/Aug/2025 11:58:39] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:58:43,907 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 11:58:44,136 - INFO - 127.0.0.1 - - [11/Aug/2025 11:58:44] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:58:48,912 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 11:58:49,128 - INFO - 127.0.0.1 - - [11/Aug/2025 11:58:49] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:58:53,908 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 11:58:54,132 - INFO - 127.0.0.1 - - [11/Aug/2025 11:58:54] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:58:58,919 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 11:58:59,138 - INFO - 127.0.0.1 - - [11/Aug/2025 11:58:59] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:59:03,910 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 11:59:04,104 - INFO - 127.0.0.1 - - [11/Aug/2025 11:59:04] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:59:08,906 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 11:59:09,112 - INFO - 127.0.0.1 - - [11/Aug/2025 11:59:09] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:59:13,921 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 11:59:14,181 - INFO - 127.0.0.1 - - [11/Aug/2025 11:59:14] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:59:18,912 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 11:59:19,225 - INFO - 127.0.0.1 - - [11/Aug/2025 11:59:19] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 11:59:23,922 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 11:59:24,226 - INFO - 127.0.0.1 - - [11/Aug/2025 11:59:24] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 12:00:23,923 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 12:00:24,286 - INFO - 127.0.0.1 - - [11/Aug/2025 12:00:24] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 12:01:23,989 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 12:01:24,540 - INFO - 127.0.0.1 - - [11/Aug/2025 12:01:24] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 12:01:58,142 - INFO -  * Detected change in 'C:\\Users\\OrdiOne\\Desktop\\bot\\app.py', reloading
+2025-08-11 12:01:58,148 - INFO -  * Detected change in 'C:\\Users\\OrdiOne\\Desktop\\bot\\app.py', reloading
+2025-08-11 12:01:58,904 - INFO -  * Restarting with watchdog (windowsapi)
+2025-08-11 12:02:04,834 - INFO - Model loaded successfully from C:\Users\OrdiOne\Desktop\bot\Ai Model\bot_detection_model\bot_detection_model.pkl
+2025-08-11 12:02:04,834 - INFO - Requires 7 features: max_time_diff, std_time_diff, num_time_events, num_behavior_movements, events_per_sec, total_duration, avg_time_diff
+2025-08-11 12:02:04,834 - INFO - Label mapping: {0: 'human', 1: 'moderate_bot', 2: 'advanced_bot'}
+2025-08-11 12:02:04,904 - WARNING -  * Debugger is active!
+2025-08-11 12:02:04,916 - INFO -  * Debugger PIN: 109-414-890
+2025-08-11 12:02:12,262 - INFO -  * Detected change in 'C:\\Users\\OrdiOne\\Desktop\\bot\\app.py', reloading
+2025-08-11 12:02:12,293 - INFO -  * Detected change in 'C:\\Users\\OrdiOne\\Desktop\\bot\\app.py', reloading
+2025-08-11 12:02:13,380 - INFO -  * Restarting with watchdog (windowsapi)
+2025-08-11 12:02:17,432 - INFO - Model loaded successfully from C:\Users\OrdiOne\Desktop\bot\Ai Model\bot_detection_model\bot_detection_model.pkl
+2025-08-11 12:02:17,432 - INFO - Requires 7 features: max_time_diff, std_time_diff, num_time_events, num_behavior_movements, events_per_sec, total_duration, avg_time_diff
+2025-08-11 12:02:17,432 - INFO - Label mapping: {0: 'human', 1: 'moderate_bot', 2: 'advanced_bot'}
+2025-08-11 12:02:17,472 - WARNING -  * Debugger is active!
+2025-08-11 12:02:17,478 - INFO -  * Debugger PIN: 109-414-890
+2025-08-11 12:02:23,922 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 12:02:24,144 - INFO - 127.0.0.1 - - [11/Aug/2025 12:02:24] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 12:02:28,747 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 12:02:28,964 - INFO - 127.0.0.1 - - [11/Aug/2025 12:02:28] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 12:02:33,912 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 12:02:34,196 - INFO - 127.0.0.1 - - [11/Aug/2025 12:02:34] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 12:02:38,743 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 12:02:39,007 - INFO - 127.0.0.1 - - [11/Aug/2025 12:02:39] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 12:02:43,746 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 12:02:43,998 - INFO - 127.0.0.1 - - [11/Aug/2025 12:02:43] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 12:02:48,751 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 12:02:48,990 - INFO - 127.0.0.1 - - [11/Aug/2025 12:02:48] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 12:02:53,912 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 12:02:54,188 - INFO - 127.0.0.1 - - [11/Aug/2025 12:02:54] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 12:02:58,910 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 12:02:59,127 - INFO - 127.0.0.1 - - [11/Aug/2025 12:02:59] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 12:03:03,907 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 12:03:04,155 - INFO - 127.0.0.1 - - [11/Aug/2025 12:03:04] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 12:03:08,904 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 12:03:09,115 - INFO - 127.0.0.1 - - [11/Aug/2025 12:03:09] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 12:03:13,914 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 12:03:14,231 - INFO - 127.0.0.1 - - [11/Aug/2025 12:03:14] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 12:03:18,922 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 12:03:19,227 - INFO - 127.0.0.1 - - [11/Aug/2025 12:03:19] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 12:03:23,918 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 12:03:24,126 - INFO - 127.0.0.1 - - [11/Aug/2025 12:03:24] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 12:03:28,920 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 12:03:29,197 - INFO - 127.0.0.1 - - [11/Aug/2025 12:03:29] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 12:03:33,920 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 12:03:34,308 - INFO - 127.0.0.1 - - [11/Aug/2025 12:03:34] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 12:03:38,909 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 12:03:39,220 - INFO - 127.0.0.1 - - [11/Aug/2025 12:03:39] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 12:03:43,963 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 12:03:45,435 - INFO - 127.0.0.1 - - [11/Aug/2025 12:03:45] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 12:03:48,908 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 12:03:49,153 - INFO - 127.0.0.1 - - [11/Aug/2025 12:03:49] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 12:04:23,913 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 12:04:24,209 - INFO - 127.0.0.1 - - [11/Aug/2025 12:04:24] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 12:05:23,933 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 12:05:24,269 - INFO - 127.0.0.1 - - [11/Aug/2025 12:05:24] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 12:05:28,129 - INFO -  * Detected change in 'C:\\Users\\OrdiOne\\Desktop\\bot\\bot_detection_model\\app.py', reloading
+2025-08-11 12:05:28,691 - INFO -  * Restarting with watchdog (windowsapi)
+2025-08-11 12:05:35,687 - INFO - Model loaded successfully from C:\Users\OrdiOne\Desktop\bot\Ai Model\bot_detection_model\bot_detection_model.pkl
+2025-08-11 12:05:35,687 - INFO - Requires 7 features: max_time_diff, std_time_diff, num_time_events, num_behavior_movements, events_per_sec, total_duration, avg_time_diff
+2025-08-11 12:05:35,687 - INFO - Label mapping: {0: 'human', 1: 'moderate_bot', 2: 'advanced_bot'}
+2025-08-11 12:05:35,736 - WARNING -  * Debugger is active!
+2025-08-11 12:05:35,746 - INFO -  * Debugger PIN: 109-414-890
+2025-08-11 12:06:24,010 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 12:06:25,268 - INFO - 127.0.0.1 - - [11/Aug/2025 12:06:25] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 12:06:46,281 - INFO -  * Detected change in 'C:\\Users\\OrdiOne\\Desktop\\bot\\app.py', reloading
+2025-08-11 12:06:46,285 - INFO -  * Detected change in 'C:\\Users\\OrdiOne\\Desktop\\bot\\app.py', reloading
+2025-08-11 12:06:48,143 - INFO -  * Restarting with watchdog (windowsapi)
+2025-08-11 12:06:56,522 - INFO - Model loaded successfully from C:\Users\OrdiOne\Desktop\bot\Ai Model\bot_detection_model\bot_detection_model.pkl
+2025-08-11 12:06:56,522 - INFO - Requires 7 features: max_time_diff, std_time_diff, num_time_events, num_behavior_movements, events_per_sec, total_duration, avg_time_diff
+2025-08-11 12:06:56,522 - INFO - Label mapping: {0: 'human', 1: 'moderate_bot', 2: 'advanced_bot'}
+2025-08-11 12:06:56,608 - WARNING -  * Debugger is active!
+2025-08-11 12:06:56,620 - INFO -  * Debugger PIN: 109-414-890
+2025-08-11 12:07:23,914 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 12:07:24,329 - INFO - 127.0.0.1 - - [11/Aug/2025 12:07:24] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 12:08:23,920 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 12:08:24,096 - INFO - 127.0.0.1 - - [11/Aug/2025 12:08:24] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 12:09:23,921 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 12:09:24,238 - INFO - 127.0.0.1 - - [11/Aug/2025 12:09:24] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 12:10:23,926 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 12:10:24,157 - INFO - 127.0.0.1 - - [11/Aug/2025 12:10:24] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 12:11:23,926 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 12:11:24,225 - INFO - 127.0.0.1 - - [11/Aug/2025 12:11:24] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 12:12:23,924 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 12:12:24,485 - INFO - 127.0.0.1 - - [11/Aug/2025 12:12:24] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 12:13:23,922 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 12:13:24,145 - INFO - 127.0.0.1 - - [11/Aug/2025 12:13:24] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 12:14:23,921 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 12:14:24,146 - INFO - 127.0.0.1 - - [11/Aug/2025 12:14:24] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 12:15:23,920 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 12:15:24,159 - INFO - 127.0.0.1 - - [11/Aug/2025 12:15:24] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 12:15:52,363 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 12:15:52,596 - INFO - 127.0.0.1 - - [11/Aug/2025 12:15:52] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 12:15:53,747 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 12:15:53,932 - INFO - 127.0.0.1 - - [11/Aug/2025 12:15:53] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 12:15:58,914 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 12:15:59,134 - INFO - 127.0.0.1 - - [11/Aug/2025 12:15:59] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 12:16:03,921 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 12:16:04,166 - INFO - 127.0.0.1 - - [11/Aug/2025 12:16:04] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 12:16:08,944 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 12:16:09,201 - INFO - 127.0.0.1 - - [11/Aug/2025 12:16:09] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 12:16:13,909 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 12:16:13,994 - INFO - 127.0.0.1 - - [11/Aug/2025 12:16:13] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 12:16:18,904 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 12:16:18,988 - INFO - 127.0.0.1 - - [11/Aug/2025 12:16:18] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 12:16:23,909 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 12:16:24,016 - INFO - 127.0.0.1 - - [11/Aug/2025 12:16:24] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 12:16:28,961 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 12:16:29,224 - INFO - 127.0.0.1 - - [11/Aug/2025 12:16:29] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 12:16:34,843 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 12:16:35,392 - INFO - 127.0.0.1 - - [11/Aug/2025 12:16:35] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 12:16:39,034 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 12:16:39,394 - INFO - 127.0.0.1 - - [11/Aug/2025 12:16:39] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 12:16:44,150 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 12:16:44,768 - INFO - 127.0.0.1 - - [11/Aug/2025 12:16:44] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 12:16:48,966 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 12:16:49,360 - INFO - 127.0.0.1 - - [11/Aug/2025 12:16:49] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 12:16:53,914 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 12:16:54,099 - INFO - 127.0.0.1 - - [11/Aug/2025 12:16:54] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 12:16:58,916 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 12:16:59,071 - INFO - 127.0.0.1 - - [11/Aug/2025 12:16:59] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 12:17:03,913 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 12:17:04,169 - INFO - 127.0.0.1 - - [11/Aug/2025 12:17:04] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 12:17:08,918 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 12:17:09,179 - INFO - 127.0.0.1 - - [11/Aug/2025 12:17:09] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 12:17:13,922 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 12:17:14,112 - INFO - 127.0.0.1 - - [11/Aug/2025 12:17:14] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 12:17:18,912 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 12:17:19,059 - INFO - 127.0.0.1 - - [11/Aug/2025 12:17:19] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 12:17:23,978 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 12:17:24,265 - INFO - 127.0.0.1 - - [11/Aug/2025 12:17:24] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 12:17:28,913 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 12:17:29,106 - INFO - 127.0.0.1 - - [11/Aug/2025 12:17:29] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 12:17:33,923 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 12:17:34,153 - INFO - 127.0.0.1 - - [11/Aug/2025 12:17:34] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 12:17:39,007 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 12:17:39,234 - INFO - 127.0.0.1 - - [11/Aug/2025 12:17:39] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 12:17:44,037 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 12:17:44,364 - INFO - 127.0.0.1 - - [11/Aug/2025 12:17:44] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 12:17:48,921 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 12:17:49,130 - INFO - 127.0.0.1 - - [11/Aug/2025 12:17:49] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 12:17:53,927 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 12:17:54,165 - INFO - 127.0.0.1 - - [11/Aug/2025 12:17:54] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 12:17:58,928 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 12:17:59,156 - INFO - 127.0.0.1 - - [11/Aug/2025 12:17:59] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 12:18:23,922 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 12:18:24,281 - INFO - 127.0.0.1 - - [11/Aug/2025 12:18:24] "GET /analyze-file HTTP/1.1" 200 -
+2025-08-11 12:19:23,907 - INFO - Loaded 20 recent events from 20 total events
+2025-08-11 12:19:24,070 - INFO - 127.0.0.1 - - [11/Aug/2025 12:19:24] "GET /analyze-file HTTP/1.1" 200 -
